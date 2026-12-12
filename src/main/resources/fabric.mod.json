@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "maslo_by_2",
+  "version": "2.0.0",
+  "name": "Maslo BY 2.0",
+  "description": "Maslo BY 2.0 Fabric Client",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.maslo.by2.MasloClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
